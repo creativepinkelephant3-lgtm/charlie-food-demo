@@ -1,0 +1,174 @@
+:root {
+  --ink:#30251e;
+  --muted:#685748;
+  --paper:#f7f1e7;
+  --surface:#fffaf1;
+  --line:#e5d7c5;
+  --gold:#ecc485;
+  --wood:#37231a;
+  --deep:#261a14;
+}
+body {background:var(--paper);color:var(--ink);font-family:system-ui,sans-serif}
+aside {width:210px;background:var(--deep);padding:32px 18px;z-index:2}
+.brand {font-family:Georgia,serif;color:#f8e4c3;letter-spacing:-.045em;line-height:1}
+.brand small {display:block;margin-top:10px;color:#d9b783;font:600 13px system-ui;letter-spacing:.08em}
+nav button {color:#f2dfc5;font-weight:550}
+nav button:hover,nav button.active {background:#584032;color:white;filter:none}
+main {margin-left:210px;padding:26px clamp(20px,4vw,62px) 40px;max-width:1720px}
+h1,h2,h3 {font-family:Georgia,serif;line-height:1.1}
+h1 {font-weight:500;margin-bottom:20px}
+h2 {font-size:24px;font-weight:600}
+h3 {font-weight:600}
+small,.muted,footer {color:var(--muted)}
+.badge {background:#ede0cc;color:#63432b}
+button {color:#513423;background:#efe2cf;border-radius:8px;min-height:42px}
+button.primary {background:#79472d;color:#fff8ec}
+button:focus-visible,input:focus,select:focus {outline-color:#966134}
+.panel,.card {border-color:var(--line);background:var(--surface);border-radius:14px}
+.panel {box-shadow:0 4px 18px #45261506}
+.line {border-color:var(--line)}
+.empty,.item {background:#f3eadb}
+input,select {border-color:#d9c7b1;color:var(--ink);background:#fffdf8}
+.roles {gap:8px;margin:13px 0 23px}
+.roles button {border-color:var(--line);background:#fffaf2;padding:11px 14px}
+.roles button[aria-pressed=true] {background:var(--wood);color:#fff7e9;border-color:var(--wood)}
+.roles button[aria-pressed=true] small {color:#efcfa8}
+.roles small {font-size:13px}
+.split {align-items:start}
+.menu-hero {
+  position:relative;isolation:isolate;display:flex;align-items:end;
+  min-height:clamp(270px,38vw,485px);padding:clamp(24px,5vw,68px);
+  background:#473123 url(fotos/salon.webp) center 53% / cover;
+  overflow:hidden;border-radius:19px;margin-bottom:20px
+}
+.menu-hero::before {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#21150fee 0%,#26170e91 46%,#23160d15 100%),linear-gradient(0deg,#1d110da8,transparent 64%)}
+.menu-hero h1 {font-size:clamp(48px,8vw,112px);color:#fff1d7;font-weight:500;margin:8px 0 10px;letter-spacing:-.055em}
+.menu-hero p {margin:0;color:#fff0da;max-width:35ch}
+.menu-hero .eyebrow {color:#f5d29a;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.menu-toolbar {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:18px 0}
+.menu-toolbar nav {display:flex;flex-wrap:wrap;gap:7px}
+.menu-toolbar a {padding:8px 12px;background:#eee1ce;color:#633e26;border-radius:20px;text-decoration:none;font-size:14px;font-weight:650}
+.menu-toolbar a:focus-visible {outline:2px solid #966134;outline-offset:3px}
+.customer-menu {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.customer-menu .panel {padding:15px}
+.customer-menu .card {border:0;background:transparent;padding:0}
+.customer-menu .card h3 {margin:0 0 8px;font-size:19px}
+.customer-menu .card strong {color:#713e25}
+.customer-menu .card .row {margin:10px 0 0}
+.order-summary .panel:first-child {border-top:4px solid #b27645}
+.gallery {margin-top:30px}
+.gallery .photos {display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:10px}
+.gallery figure {margin:0;min-width:0}
+.gallery img {display:block;width:100%;height:clamp(120px,18vw,240px);object-fit:cover;border-radius:12px}
+.gallery figcaption {margin-top:7px;color:var(--muted);font-size:14px}
+.operational-banner {height:5px;background:linear-gradient(90deg,#89502c,#d6ae76);border-radius:10px;margin:-6px 0 20px}
+@media (max-width:800px) {
+  aside {width:auto;padding:16px 18px}
+  .brand {display:flex!important;align-items:baseline;gap:10px}
+  .brand small {margin:0}
+  main {margin-left:0}
+  .menu-hero::before {background:linear-gradient(0deg,#21150ff5,#21150f28 95%)}
+}
+@media (max-width:450px) {
+  .customer-menu {grid-template-columns:1fr}
+  .gallery .photos {grid-template-columns:1fr 1fr}
+  .gallery figure:last-child {grid-column:1/-1}
+}
+@media print {.roles,.operational-banner,.gallery {display:none}main {margin:0}}
+.food-photo {display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:9px;margin:0 0 12px;background:#efe2cf}
+.menu-sample {color:var(--muted);font-size:14px;margin:0 0 12px}
+.carta-only aside,.carta-only #roles,.carta-only main > .badge,.carta-only footer {display:none}
+.carta-only main {max-width:1150px;margin-inline:auto}
+.customer-menu {grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+
+/* Carta y operación de Charlie Food */
+:root {
+  --ink:#26221f;
+  --muted:#68594c;
+  --paper:#f6f2eb;
+  --surface:#fffdf8;
+  --line:#e4d9ca;
+  --wood:#332821;
+  --deep:#1c1917;
+  --gold:#ddba80;
+}
+body {background:radial-gradient(ellipse at top right,#eee3d5 0,transparent 42rem),var(--paper)}
+aside {border-right:1px solid #574638}
+.brand {font-style:italic;font-size:31px!important;letter-spacing:-.05em!important}
+.brand small {font-style:normal;text-transform:uppercase;letter-spacing:.15em}
+nav button {border-radius:7px}
+nav button.active {box-shadow:inset 3px 0 var(--gold);background:#352b25}
+main {padding-top:28px}
+h1 {letter-spacing:-.045em}
+h2 {letter-spacing:-.025em}
+.badge {background:#f4e9d8;border:1px solid #ead8bc;letter-spacing:.025em}
+.roles {gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface)}
+.roles button {border:0;border-radius:0;background:transparent;padding:13px 16px}
+.roles button+button {border-left:1px solid var(--line)}
+.roles button[aria-pressed=true] {background:var(--deep);color:#fff3df;box-shadow:inset 0 -3px var(--gold)}
+.panel,.card {border-radius:12px}
+.panel {box-shadow:0 6px 20px #30231709}
+button.primary {background:var(--deep);color:#fce9ca;box-shadow:inset 0 -2px #ac8250}
+button.primary:hover {background:#453225;filter:none}
+.item {background:#f5ede2;border:1px solid #e6d7c4}
+.item:hover {background:#eee0cb;filter:none}
+.line {gap:12px}
+.total {font-variant-numeric:tabular-nums;color:#472c1d}
+.operational-banner {height:2px;background:linear-gradient(90deg,#a47c47,#ead9ba 65%,transparent)}
+.menu-hero {min-height:clamp(310px,40vw,580px);border-radius:14px;outline:1px solid #ffffff34;outline-offset:-10px}
+.menu-hero::before {background:linear-gradient(90deg,#18110ceb 0%,#1d140b83 49%,#23160d0a 100%),linear-gradient(0deg,#1d110daf,transparent 75%)}
+.menu-hero h1 {font-style:italic;font-size:clamp(52px,9vw,126px);letter-spacing:-.06em;font-weight:400}
+.menu-hero .eyebrow {display:inline-block;border-bottom:1px solid #e7c58b96;padding-bottom:10px}
+.menu-toolbar {padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.menu-toolbar a {background:transparent;border:1px solid #d9c4a7;border-radius:6px}
+.menu-toolbar a:hover {background:#ece0cd}
+.customer-menu {gap:16px}
+.customer-menu .panel {overflow:hidden;padding:0;min-height:100%}
+.customer-menu .panel h2 {padding:14px 16px;margin:0;color:#69492b;font:700 14px system-ui;text-transform:uppercase;letter-spacing:.09em;background:#f1e7d9;border-bottom:1px solid var(--line)}
+.customer-menu .panel .grid {gap:0;grid-template-columns:1fr}
+.customer-menu .card {padding:0 16px 18px}
+.customer-menu .card+.card {border-top:1px solid var(--line);padding-top:12px}
+.customer-menu .card h3 {margin:0 0 8px;font-size:clamp(19px,2vw,24px)}
+.customer-menu .card strong {font-variant-numeric:tabular-nums}
+.food-photo {width:calc(100% + 32px);max-width:none;margin:0 -16px 16px;border-radius:0;aspect-ratio:4/3}
+.gallery {border-top:1px solid var(--line);padding-top:22px}
+.gallery img {border-radius:7px}
+.carta-only main {max-width:1280px}
+@media(max-width:800px){
+  aside {border-right:0;border-bottom:1px solid #574638}
+  .menu-hero::before {background:linear-gradient(0deg,#18100de8,#18100d18 95%)}
+}
+@media(max-width:650px){
+  .roles button:nth-child(3) {border-left:0}
+  .roles button:nth-child(n+3) {border-top:1px solid var(--line)}
+}
+@media(max-width:450px){
+  .customer-menu {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .customer-menu .panel h2 {font-size:12px;padding:12px 10px;letter-spacing:.04em;overflow-wrap:anywhere}
+  .customer-menu .card {padding-left:10px;padding-right:10px}
+  .food-photo {width:calc(100% + 20px);margin-left:-10px;margin-right:-10px}
+}
+@media print {body{background:white}.panel{box-shadow:none}}
+.reports table{border-collapse:collapse;width:100%;font-size:15px;margin:0 0 14px}.reports th,.reports td{padding:9px;text-align:left;border-bottom:1px solid var(--line)}.reports th{background:#f2e9da}
+
+/* Luz natural, salvia y marfil */
+:root{--ink:#203632;--muted:#536861;--paper:#f4f8f5;--surface:#fff;--line:#d4e2db;--wood:#396253;--deep:#214d40;--gold:#e6c680}
+body{background:linear-gradient(130deg,#eef7f2,#fffdf7 55%,#eef6f3)}
+aside{background:#e4f0e8;border-color:#c9ddd0}
+strong.brand,aside .brand{color:#204437}
+.brand small{color:#496854}
+aside nav button{color:#324f43}
+aside nav button.active,aside nav button:hover{background:#cee3d4;color:#1d4232;box-shadow:inset 3px 0 #477d60}
+.roles button[aria-pressed=true],button.primary{background:#2d6552;color:white}
+.roles button[aria-pressed=true] small{color:#e6f3e9}
+.badge,.item,.empty{background:#edf5ef;color:#335444;border-color:#d2e3d6}
+.item:hover{background:#dcece1}
+.panel,.card{background:#fff;border-color:#d9e5df;border-radius:16px}
+.menu-toolbar a,.customer-menu .panel h2{background:#e4f1e8;color:#315b45;border-color:#c9dfce}
+.menu-hero::before{background:linear-gradient(90deg,#112d25b8,transparent 85%),linear-gradient(0deg,#172b2238,transparent)}
+.menu-sample,.gallery figcaption{color:#566c60}
+.customer-menu .card strong,.total{color:#2f634c}
+.operational-banner{background:linear-gradient(90deg,#76a789,#efd390,transparent)}
+.photo-field{display:grid;gap:9px;width:100%;border:1px dashed #a6c8b3;background:#f2f8f4;padding:15px;border-radius:12px}
+.dish-preview{width:min(260px,100%);max-height:180px;object-fit:contain;border-radius:8px}
+.admin-dish .food-photo{width:100%;margin:0 0 10px;border-radius:9px}
